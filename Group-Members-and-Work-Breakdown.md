@@ -1,3 +1,5 @@
+**Group Members**: Steven S. (Flex), Anthony C. (FE), Alex W. (BE), Susan Z. (Flex, Lead)
+
 ## DAY 1
 - **Flex-1 + FE**: Splash, Front-end Auth
 - **Flex-2 + BE**: Code Editor
